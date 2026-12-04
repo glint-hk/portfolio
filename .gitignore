@@ -1,20 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output (rebuilt from public/ + src/ by `npm run deploy`, served from the gh-pages branch)
+dist/
+dist-ssr/
+.next/
+
+# Environment variables: never commit
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Tooling
+.vercel/
+.claude/
+coverage/
+
 # v0 sandbox internal files
 __v0_runtime_loader.js
 __v0_devtools.tsx
 __v0_jsx-dev-runtime.ts
 .snowflake/
 .v0-trash/
-.vercel/
-
-# Environment variables
-.env*.local
-
-# Common ignores
-dist/
-dist
-node_modules
-.next/
-.DS_Store
 
 # Personal resumes (keep out of the repo)
 Hrishikesh Kumar CV.pdf
