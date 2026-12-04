@@ -1139,6 +1139,111 @@ export default function Portfolio() {
                 Generate a PRD <ArrowRight size={16} />
               </a>
             </motion.div>
+
+            {/* Project 4 — Dyaus RangeSure */}
+            <motion.div
+              variants={fadeUp}
+              whileHover={{ y: -5 }}
+              className="group flex flex-col p-8 rounded-3xl border border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-950/50 hover:bg-white dark:hover:bg-zinc-900 hover:border-sky-300 dark:hover:border-sky-700 transition-all duration-300"
+            >
+              <div className="flex items-start justify-between mb-6">
+                <span className="px-3 py-1 rounded-full bg-sky-100 dark:bg-sky-500/10 text-sky-700 dark:text-sky-300 text-xs font-medium">
+                  Client Build · Dyaus Advisory
+                </span>
+                <div className="flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <a
+                    href="https://rangesure.vercel.app"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs font-medium text-sky-600 dark:text-sky-400 hover:underline"
+                  >
+                    Live →
+                  </a>
+                </div>
+              </div>
+              <h3 className="text-xl font-semibold mb-3">
+                RangeSure — EV Truck Range Guarantee
+              </h3>
+              <p className="text-slate-600 dark:text-zinc-400 text-sm leading-relaxed mb-6 flex-grow">
+                Will this electric truck make the trip? A physics energy model on
+                real routes, elevation and live weather, corrected by a model
+                learned from 1,500 past trips. It plans charging stops and
+                turns the result into a priced per-km route guarantee.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                {["Next.js", "Physics + ML", "Gemini API", "Leaflet Maps"].map(
+                  (tag) => (
+                    <span
+                      key={tag}
+                      className="px-3 py-1 text-xs rounded-full bg-slate-100 dark:bg-zinc-800 text-slate-600 dark:text-zinc-400"
+                    >
+                      {tag}
+                    </span>
+                  ),
+                )}
+              </div>
+              <a
+                href="https://rangesure.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-medium text-sky-600 dark:text-sky-400 hover:gap-3 transition-all"
+              >
+                Plan a trip <ArrowRight size={16} />
+              </a>
+            </motion.div>
+
+            {/* Project 5 — VayuVani */}
+            <motion.div
+              variants={fadeUp}
+              whileHover={{ y: -5 }}
+              className="group flex flex-col p-8 rounded-3xl border border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-950/50 hover:bg-white dark:hover:bg-zinc-900 hover:border-teal-300 dark:hover:border-teal-700 transition-all duration-300"
+            >
+              <div className="flex items-start justify-between mb-6">
+                <span className="px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-500/10 text-teal-700 dark:text-teal-300 text-xs font-medium">
+                  Health &amp; Climate AI
+                </span>
+                <div className="flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <a
+                    href="https://github.com/glint-hk/urban-air-quality-assistant"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs font-medium text-teal-600 dark:text-teal-400 hover:underline"
+                  >
+                    Code →
+                  </a>
+                </div>
+              </div>
+              <h3 className="text-xl font-semibold mb-3">
+                VayuVani — Air Quality Advisor
+              </h3>
+              <p className="text-slate-600 dark:text-zinc-400 text-sm leading-relaxed mb-6 flex-grow">
+                Answers whether it is safe for you to go outside today. A rules
+                engine built on EPA and WHO thresholds gives a Go / Limit / Avoid
+                verdict for your health profile, with mask and ventilation
+                advice. A Gemini assistant answers follow-ups in English or
+                Hindi.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                {["React", "Gemini API", "Bilingual EN/HI", "Accessibility"].map(
+                  (tag) => (
+                    <span
+                      key={tag}
+                      className="px-3 py-1 text-xs rounded-full bg-slate-100 dark:bg-zinc-800 text-slate-600 dark:text-zinc-400"
+                    >
+                      {tag}
+                    </span>
+                  ),
+                )}
+              </div>
+              <a
+                href="https://github.com/glint-hk/urban-air-quality-assistant"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-medium text-teal-600 dark:text-teal-400 hover:gap-3 transition-all"
+              >
+                View the code <ArrowRight size={16} />
+              </a>
+            </motion.div>
           </motion.div>
         </div>
       </section>
